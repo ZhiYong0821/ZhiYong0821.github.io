@@ -1,11 +1,13 @@
----
-title: "temp_website"
----
+# Welcome
 
-This is a Quarto website.
+Hello! My name is Tan Zhi Yong. I am currently a student at Singapore Institute of Technology (SIT), pursuing a degree related to data engineering and visualization.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am interested in how data can be transformed into meaningful insights through clear visual communication.
 
-```{r}
-1 + 1
-```
+## About Me
+
+- Degree: Bachelor of Applied Computing (FinTech)
+- Interests: Data analysis, visualization, and technology
+- Tools I have used: R, Quarto, GitHub
+
+![My Photo](myphoto.jpg)

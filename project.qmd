@@ -1,0 +1,15 @@
+# Project
+
+## Project Overview
+
+Before entering SIT, I worked on a project related to data analysis and system design. The goal of the project was to better understand how structured data can be processed and presented effectively.
+
+## My Role
+
+- Data preparation
+- Basic analysis
+- Documentation of findings
+
+## What I Learned
+
+This project helped me appreciate the importance of clean data and clear documentation, which directly relates to what I am learning in AAI1001.

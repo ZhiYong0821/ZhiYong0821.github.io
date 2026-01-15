@@ -5,5 +5,96 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "temp_website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "I used ChatGPT as a GenAI tool to assist me in understanding the Quarto workflow and GitHub Pages configuration.\n\n\n\nThe tool helped clarify step-by-step processes, such as configuring _quarto.yml, setting the output directory, and understanding how Quarto interacts with GitHub Pages.\n\n\n\n\nFaster understanding of unfamiliar tools\nClear explanations of technical steps\nReduced trial-and-error time\n\n\n\n\nOne challenge was ensuring that I fully understood the generated suggestions instead of copying them blindly.\n\n\n\nI believe GenAI tools can assist me in future studies by supporting learning, debugging, and documentation, as long as they are used responsibly."
+  },
+  {
+    "objectID": "reflection.html#genai-tool-used",
+    "href": "reflection.html#genai-tool-used",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "I used ChatGPT as a GenAI tool to assist me in understanding the Quarto workflow and GitHub Pages configuration."
+  },
+  {
+    "objectID": "reflection.html#how-genai-helped",
+    "href": "reflection.html#how-genai-helped",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "The tool helped clarify step-by-step processes, such as configuring _quarto.yml, setting the output directory, and understanding how Quarto interacts with GitHub Pages."
+  },
+  {
+    "objectID": "reflection.html#benefits",
+    "href": "reflection.html#benefits",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "Faster understanding of unfamiliar tools\nClear explanations of technical steps\nReduced trial-and-error time"
+  },
+  {
+    "objectID": "reflection.html#challenges",
+    "href": "reflection.html#challenges",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "One challenge was ensuring that I fully understood the generated suggestions instead of copying them blindly."
+  },
+  {
+    "objectID": "reflection.html#future-use",
+    "href": "reflection.html#future-use",
+    "title": "Reflection on the Use of GenAI",
+    "section": "",
+    "text": "I believe GenAI tools can assist me in future studies by supporting learning, debugging, and documentation, as long as they are used responsibly."
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "Project",
+    "section": "",
+    "text": "Before entering SIT, I worked on a project related to data analysis and system design. The goal of the project was to better understand how structured data can be processed and presented effectively.\n\n\n\n\nData preparation\nBasic analysis\nDocumentation of findings\n\n\n\n\nThis project helped me appreciate the importance of clean data and clear documentation, which directly relates to what I am learning in AAI1001."
+  },
+  {
+    "objectID": "project.html#project-overview",
+    "href": "project.html#project-overview",
+    "title": "Project",
+    "section": "",
+    "text": "Before entering SIT, I worked on a project related to data analysis and system design. The goal of the project was to better understand how structured data can be processed and presented effectively."
+  },
+  {
+    "objectID": "project.html#my-role",
+    "href": "project.html#my-role",
+    "title": "Project",
+    "section": "",
+    "text": "Data preparation\nBasic analysis\nDocumentation of findings"
+  },
+  {
+    "objectID": "project.html#what-i-learned",
+    "href": "project.html#what-i-learned",
+    "title": "Project",
+    "section": "",
+    "text": "This project helped me appreciate the importance of clean data and clear documentation, which directly relates to what I am learning in AAI1001."
+  },
+  {
+    "objectID": "data-viz.html",
+    "href": "data-viz.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "The following visualization uses the built-in iris dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.\nplot(iris\\(Sepal.Length, iris\\)Petal.Length, xlab = “Sepal Length”, ylab = “Petal Length”, main = “Sepal Length vs Petal Length”)"
+  },
+  {
+    "objectID": "data-viz.html#visualization-example",
+    "href": "data-viz.html#visualization-example",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "The following visualization uses the built-in iris dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.\nplot(iris\\(Sepal.Length, iris\\)Petal.Length, xlab = “Sepal Length”, ylab = “Petal Length”, main = “Sepal Length vs Petal Length”)"
   }
 ]

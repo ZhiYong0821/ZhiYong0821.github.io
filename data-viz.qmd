@@ -1,0 +1,11 @@
+# Data Visualization
+
+## Visualization Example
+
+The following visualization uses the built-in `iris` dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.
+
+```{r}
+plot(iris$Sepal.Length, iris$Petal.Length,
+     xlab = "Sepal Length",
+     ylab = "Petal Length",
+     main = "Sepal Length vs Petal Length")

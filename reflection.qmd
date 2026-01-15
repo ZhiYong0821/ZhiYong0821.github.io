@@ -1,0 +1,23 @@
+# Reflection on the Use of GenAI
+
+## GenAI Tool Used
+
+I used ChatGPT as a GenAI tool to assist me in understanding the Quarto workflow and GitHub Pages configuration.
+
+## How GenAI Helped
+
+The tool helped clarify step-by-step processes, such as configuring `_quarto.yml`, setting the output directory, and understanding how Quarto interacts with GitHub Pages.
+
+## Benefits
+
+- Faster understanding of unfamiliar tools
+- Clear explanations of technical steps
+- Reduced trial-and-error time
+
+## Challenges
+
+One challenge was ensuring that I fully understood the generated suggestions instead of copying them blindly.
+
+## Future Use
+
+I believe GenAI tools can assist me in future studies by supporting learning, debugging, and documentation, as long as they are used responsibly.
