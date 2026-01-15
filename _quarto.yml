@@ -3,8 +3,10 @@ project:
   output-dir: docs
 
 website:
-  title: "temp_website"
+  title: "Zhi Yong's Site"
+  favicon: favicon.png
   navbar:
+    logo: logo.png
     left:
       - href: index.qmd
         text: Home

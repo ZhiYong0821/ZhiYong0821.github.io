@@ -9,9 +9,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "temp_website",
+    "title": "Home",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Hello! My name is Tan Zhi Yong. I am currently a student at Singapore Institute of Technology (SIT).\nI am interested in data, technology, and how information can be communicated clearly through visualization."
   },
   {
     "objectID": "reflection.html",
@@ -88,13 +88,34 @@
     "href": "data-viz.html",
     "title": "Data Visualization",
     "section": "",
-    "text": "The following visualization uses the built-in iris dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.\nplot(iris\\(Sepal.Length, iris\\)Petal.Length, xlab = “Sepal Length”, ylab = “Petal Length”, main = “Sepal Length vs Petal Length”)"
+    "text": "This visualization was created as part of a small exploratory data analysis exercise that I worked on during my studies. The objective of the task was to practice using R to visualize quantitative data and to understand how visual encodings can help reveal relationships between variables.\nFor this exercise, I used the built-in iris dataset in R, which contains numerical measurements of different parts of iris flowers across three species.\n\n\n\n\nThe plot below visualizes the relationship between sepal length and petal length, which are both quantitative (numerical) variables measured in centimeters.\n\nplot(iris$Sepal.Length, iris$Petal.Length,\n     xlab = \"Sepal Length\",\n     ylab = \"Petal Length\",\n     main = \"Sepal Length vs Petal Length\")"
   },
   {
     "objectID": "data-viz.html#visualization-example",
     "href": "data-viz.html#visualization-example",
     "title": "Data Visualization",
     "section": "",
-    "text": "The following visualization uses the built-in iris dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.\nplot(iris\\(Sepal.Length, iris\\)Petal.Length, xlab = “Sepal Length”, ylab = “Petal Length”, main = “Sepal Length vs Petal Length”)"
+    "text": "The plot below visualizes the relationship between sepal length and petal length, which are both quantitative (numerical) variables measured in centimeters.\n\nplot(iris$Sepal.Length, iris$Petal.Length,\n     xlab = \"Sepal Length\",\n     ylab = \"Petal Length\",\n     main = \"Sepal Length vs Petal Length\")"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home",
+    "section": "",
+    "text": "Hello! My name is Tan Zhi Yong. I am currently a student at Singapore Institute of Technology (SIT).\nI am interested in data, technology, and how information can be communicated clearly through visualization."
+  },
+  {
+    "objectID": "index.html#my-interest-gym",
+    "href": "index.html#my-interest-gym",
+    "title": "Home",
+    "section": "My Interest: Gym",
+    "text": "My Interest: Gym\nI enjoy going to the gym because it helps me stay disciplined, healthy, and focused.\nRegular training also helps me manage stress and maintain a balanced lifestyle alongside my studies.\n\n\n\n\n  Your browser does not support the video tag. \n\n\nA small reminder I keep for myself: consistency beats intensity."
+  },
+  {
+    "objectID": "data-viz.html#project-background",
+    "href": "data-viz.html#project-background",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "This visualization was created as part of a small exploratory data analysis exercise that I worked on during my studies. The objective of the task was to practice using R to visualize quantitative data and to understand how visual encodings can help reveal relationships between variables.\nFor this exercise, I used the built-in iris dataset in R, which contains numerical measurements of different parts of iris flowers across three species."
   }
 ]

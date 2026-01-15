@@ -1,11 +1,20 @@
 # Data Visualization
 
+## Project Background
+
+This visualization was created as part of a small exploratory data analysis exercise that I worked on during my studies. The objective of the task was to practice using R to visualize quantitative data and to understand how visual encodings can help reveal relationships between variables.
+
+For this exercise, I used the built-in `iris` dataset in R, which contains numerical measurements of different parts of iris flowers across three species.
+
+---
+
 ## Visualization Example
 
-The following visualization uses the built-in `iris` dataset in R. It shows the relationship between sepal length and petal length for different species of flowers.
+The plot below visualizes the relationship between **sepal length** and **petal length**, which are both quantitative (numerical) variables measured in centimeters.
 
 ```{r}
 plot(iris$Sepal.Length, iris$Petal.Length,
      xlab = "Sepal Length",
      ylab = "Petal Length",
      main = "Sepal Length vs Petal Length")
+```

@@ -1,13 +1,26 @@
-# Welcome
-
-Hello! My name is Tan Zhi Yong. I am currently a student at Singapore Institute of Technology (SIT), pursuing a degree related to data engineering and visualization.
-
-I am interested in how data can be transformed into meaningful insights through clear visual communication.
+---
+title: "Home"
+---
 
 ## About Me
 
-- Degree: Bachelor of Applied Computing (FinTech)
-- Interests: Data analysis, visualization, and technology
-- Tools I have used: R, Quarto, GitHub
+Hello! My name is Tan Zhi Yong. I am currently a student at Singapore Institute of Technology (SIT).  
+I am interested in data, technology, and how information can be communicated clearly through visualization.
 
-![My Photo](myphoto.jpg)
+## My Interest: Gym
+
+I enjoy going to the gym because it helps me stay disciplined, healthy, and focused.  
+Regular training also helps me manage stress and maintain a balanced lifestyle alongside my studies.
+
+<div style="text-align:center; margin-top: 12px;">
+  <img src="weightlifting.png" width="300" alt="Weightlifting">
+</div>
+
+<div style="text-align:center; margin-top: 16px;">
+  <video width="420" controls autoplay loop muted playsinline>
+    <source src="gym.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+> A small reminder I keep for myself: consistency beats intensity.
